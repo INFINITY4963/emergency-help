@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Emergency Help</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 10px;
+      border: 10px solid #333;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+    #map {
+      height: 400px;
+      width: 100%;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Emergency Help</h1>
+  <button id="get-location">Get Location</button>
+  <div id="map"></div>
+
+  <!-- Google Maps API -->
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"
+    async
+    defer>
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
